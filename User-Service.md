@@ -68,7 +68,6 @@ Example response:
 }
 ```
 
-
 ---
 ## Create User
 Create the user from this service.
@@ -98,6 +97,7 @@ Example response:
     "major" : "Information Technology",
 }
 ```
+On success the HTTP status code is `201` too.
 
 ---
 ## Update User
