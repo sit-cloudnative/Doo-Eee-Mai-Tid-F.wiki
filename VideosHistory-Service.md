@@ -1,3 +1,14 @@
+## Table of Contents
+* [GET /video_histories](#get*video_histories)
+* [GET /video_histories/{id}](#get*video_historiesid)
+* [POST /video_histories](#post*video_histories)
+* [PUT /video_histories/{id}](#put*video_historiesid)
+* [DELETE /video_histories/{id}](#delete*video_historiesid)
+* [GET /videos_histories/users/{user_id}](#get*videos_historiesusersuser_id)
+* [GET /videos_histories/videos/{video_id}](#get-videos_historiesvideosvideo_id)
+___
+
+
 ## GET /video_histories
 
 List all video history.
