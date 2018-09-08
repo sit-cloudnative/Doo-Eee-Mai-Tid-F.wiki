@@ -1,5 +1,3 @@
-# Favorites Services
-
 |Attribute     |Type          |Required      |Description                 |
 |--------------|--------------|--------------|----------------------------|
 |`id`|integer|yes|The unique ID of favorites record|
@@ -7,8 +5,8 @@
 |`courseId`|integer|yes|The unique ID of course|
 
 
-## Post Favorites
-Add favorites class in this service.
+## Post Favorite
+Add a favorite class in this service.
 
 ```
 POST /favorites
@@ -54,8 +52,8 @@ Example response:
 ]
 ```
 
-## Delete Favorites
-Delete favorites class in this service.
+## Delete Favorite
+Delete a favorite class in this service.
 ```
 DELETE /favorites/{favoriteId}
 ```
