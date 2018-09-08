@@ -61,7 +61,7 @@ Example response:
 ```json
 {
     "id" : 1,
-    "studentId" : '58130500009'
+    "studentId" : "58130500009",
     "fullName" : "Kanisorn Sutham",
     "faculty" : "Information Technology",
     "major" : "Information Technology",
@@ -92,7 +92,7 @@ Example response:
 ```json
 {
     "id" : 1,
-    "studentId" : '58130500009'
+    "studentId" : "58130500009",
     "fullName" : "Kanisorn Sutham",
     "faculty" : "Information Technology",
     "major" : "Information Technology",
@@ -123,7 +123,7 @@ Example response:
 ```json
 {
     "id" : 1,
-    "studentId" : '58130500009'
+    "studentId" : "58130500009",
     "fullName" : "Just a name",
     "faculty" : "Information Technology",
     "major" : "Information Technology",
