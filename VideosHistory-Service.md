@@ -1,5 +1,3 @@
-# VideoHistory Service
-
 ## GET /video_histories
 
 List all video history.
