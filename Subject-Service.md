@@ -44,6 +44,7 @@ Example response:
     {
       "id" : 1,
       "name" : "INT XXX - Cloud Native",
+      "videos": [{ ... }],
       "materials": [{ ... }],
       "created_at": "2014-05-07T16:22:48-04:00",
       "updated_at": "2014-05-07T16:22:48-04:00"
@@ -51,6 +52,7 @@ Example response:
     {
       "id" : 2,
       "name" : "INT XXX - Cloud Native 2",
+      "videos": [{ ... }],
       "materials": [{ ... }],
       "created_at": "2014-05-07T16:22:48-04:00",
       "updated_at": "2014-05-07T16:22:48-04:00"
@@ -76,6 +78,7 @@ Example response:
   "subject": {
       "id" : 1,
       "name" : "INT XXX - Cloud Native",
+      "videos": [{ ... }],
       "materials": [{ ... }],
       "created_at": "2014-05-07T16:22:48-04:00",
       "updated_at": "2014-05-07T16:22:48-04:00"
