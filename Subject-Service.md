@@ -24,7 +24,7 @@ Example response:
 
 ```
 
-## Get Subject
+## Get Subjects
 
 Get all subjects in this service.
 
