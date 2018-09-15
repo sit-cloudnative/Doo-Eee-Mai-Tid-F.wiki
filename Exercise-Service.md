@@ -11,9 +11,7 @@ Using for get and send exercise foreach subject.
 |`name`|string|yes|The name of exercise.|
 |`description`|string|yes|The description of exercise.|
 |`courseId`|interger|yes|The unique ID of course that exercise belong|
-|`materials`|array|yes|The material of exercise.|
-|`materials[].id`|integer|yes|The unique ID of file.|
-|`materials[].name`|string|yes|The name of exercise.|
+|`materials`|array|yes|The material id of exercise.|
 |`startDate`|date|yes|The exercise start date.|
 |`endDate`|date|yes|The exercie turnin date.|
 
@@ -26,11 +24,11 @@ Example response:
     "description" : "yes ! belong to toppic.",
     "courseId": 12,
     "materials": [
-      "id": "123"
-      "name": "quiz.pdf",
+      1231,
+      12312,
     ],
     "startDate": "2018-04-23T18:25:43.511Z",
-    "startDate": "2019-04-23T18:25:43.511Z"
+    "endDate": "2019-04-23T18:25:43.511Z"
   }
 ]
 ```
@@ -43,9 +41,7 @@ Example response:
 |`name`|string|yes|The name of exercise.|
 |`description`|string|yes|The description of exercise.|
 |`courseId`|interger|yes|The unique ID of course that exercise belong|
-|`materials`|array|yes|The material of exercise.|
-|`materials[].id`|integer|yes|The unique ID of file.|
-|`materials[].name`|string|yes|The name of exercise.|
+|`materials`|array|yes|The material id of exercise.|
 |`startDate`|date|yes|The exercise start date.|
 |`endDate`|date|yes|The exercie turnin date.|
 
@@ -57,11 +53,11 @@ Example response:
   "description" : "yes ! belong to toppic.",
   "courseId": 12,
   "materials": [
-    "id": "123"
-    "name": "quiz.pdf",
+    1231,
+    12312,
   ],
   "startDate": "2018-04-23T18:25:43.511Z",
-  "startDate": "2019-04-23T18:25:43.511Z"
+  "endDate": "2019-04-23T18:25:43.511Z"
 }
 ```
 
@@ -73,26 +69,26 @@ Example response:
 |`name`|string|yes|The name of exercise.|
 |`description`|string|yes|The description of exercise.|
 |`courseId`|interger|yes|The unique ID of course that exercise belong|
-|`materials`|array|yes|The material of exercise.|
-|`materials[].id`|integer|yes|The unique ID of file.|
-|`materials[].name`|string|yes|The name of exercise.|
+|`materials`|array|yes|The material id of exercise.|
 |`startDate`|date|yes|The exercise start date.|
 |`endDate`|date|yes|The exercie turnin date.|
 
 Example response:
 ```json
-{
-  "id" : 1,
-  "name" : "Wiki of cloud native",
-  "description" : "yes ! belong to toppic.",
-  "courseId": 12,
-  "materials": [
-    "id": "123"
-    "name": "quiz.pdf",
-  ],
-  "startDate": "2018-04-23T18:25:43.511Z",
-  "startDate": "2019-04-23T18:25:43.511Z"
-}
+[
+  {
+    "id" : 1,
+    "name" : "Wiki of cloud native",
+    "description" : "yes ! belong to toppic.",
+    "courseId": 12,
+    "materials": [
+      1231,
+      12312,
+    ],
+    "startDate": "2018-04-23T18:25:43.511Z",
+    "endDate": "2019-04-23T18:25:43.511Z"
+  }
+]
 ```
 
 ### **POST /exercises**
@@ -103,9 +99,7 @@ Example response:
 |`name`|string|yes|The name of exercise.|
 |`description`|string|yes|The description of exercise.|
 |`courseId`|interger|yes|The unique ID of course that exercise belong|
-|`materials`|array|yes|The material of exercise.|
-|`materials[].id`|integer|yes|The unique ID of file.|
-|`materials[].name`|string|yes|The name of exercise.|
+|`materials`|array|yes|The material id of exercise.|
 |`startDate`|date|yes|The exercise start date.|
 |`endDate`|date|yes|The exercie turnin date.|
 
@@ -118,11 +112,11 @@ Example request:
     "description" : "yes ! belong to toppic.",
     "courseId": 12,
     "materials": [
-      "id": "123"
-      "name": "quiz.pdf",
+      1231,
+      12312,
     ],
     "startDate": "2018-04-23T18:25:43.511Z",
-    "startDate": "2019-04-23T18:25:43.511Z"
+    "endDate": "2019-04-23T18:25:43.511Z"
   }
 ]
 ```
@@ -136,11 +130,11 @@ Example response:
     "description" : "yes ! belong to toppic.",
     "courseId": 12,
     "materials": [
-      "id": "123"
-      "name": "quiz.pdf",
+      1231,
+      12312,
     ],
     "startDate": "2018-04-23T18:25:43.511Z",
-    "startDate": "2019-04-23T18:25:43.511Z"
+    "endDate": "2019-04-23T18:25:43.511Z"
   }
 ]
 ```
@@ -149,20 +143,19 @@ Example response:
 
 |Attribute     |Type          |Required      |Description                 |
 |--------------|--------------|--------------|----------------------------|
-|`name`|string|no|The name of exercise.|
-|`description`|string|no|The description of exercise.|
-|`courseId`|interger|no|The unique ID of course that exercise belong|
-|`materials`|array|no|The material of exercise.|
-|`materials[].id`|integer|no|The unique ID of file.|
-|`materials[].name`|string|no|The name of exercise.|
-|`startDate`|date|no|The exercise start date.|
-|`endDate`|date|no|The exercie turnin date.|
+|`id`|integer|yes|The unique ID of exercises.|
+|`name`|string|yes|The name of exercise.|
+|`description`|string|yes|The description of exercise.|
+|`courseId`|interger|yes|The unique ID of course that exercise belong|
+|`materials`|array|yes|The material id of exercise.|
+|`startDate`|date|yes|The exercise start date.|
+|`endDate`|date|yes|The exercie turnin date.|
 
 Example request:
 ```json
 {
   "name" : "Wiki of cloud native topic",
-  "startDate": "2020-04-23T18:25:43.511Z"
+  "endDate": "2020-04-23T18:25:43.511Z"
 }
 ```
 
@@ -170,15 +163,15 @@ Example response:
 ```json
 {
   "id" : 1,
-  "name" : "Wiki of cloud native topic",
-  "description" : "yes ! belong to topic.",
+  "name" : "Wiki of cloud native",
+  "description" : "yes ! belong to toppic.",
   "courseId": 12,
   "materials": [
-    "id": "123"
-    "name": "quiz.pdf",
+    1231,
+    12312,
   ],
   "startDate": "2018-04-23T18:25:43.511Z",
-  "startDate": "2020-04-23T18:25:43.511Z"
+  "endDate": "2020-04-23T18:25:43.511Z"
 }
 ```
 
@@ -186,14 +179,13 @@ Example response:
 
 |Attribute     |Type          |Required      |Description                 |
 |--------------|--------------|--------------|----------------------------|
-|`name`|string|no|The name of exercise.|
-|`description`|string|no|The description of exercise.|
-|`courseId`|interger|no|The unique ID of course that exercise belong|
-|`materials`|array|no|The material of exercise.|
-|`materials[].id`|integer|no|The unique ID of file.|
-|`materials[].name`|string|no|The name of exercise.|
-|`startDate`|date|no|The exercise start date.|
-|`endDate`|date|no|The exercie turnin date.|
+|`id`|integer|yes|The unique ID of exercises.|
+|`name`|string|yes|The name of exercise.|
+|`description`|string|yes|The description of exercise.|
+|`courseId`|interger|yes|The unique ID of course that exercise belong|
+|`materials`|array|yes|The material id of exercise.|
+|`startDate`|date|yes|The exercise start date.|
+|`endDate`|date|yes|The exercie turnin date.|
 
 Example request:
 ```
@@ -204,14 +196,14 @@ Example response:
 ```json
 {
   "id" : 1,
-  "name" : "Wiki of cloud native topic",
-  "description" : "yes ! belong to topic.",
+  "name" : "Wiki of cloud native",
+  "description" : "yes ! belong to toppic.",
   "courseId": 12,
   "materials": [
-    "id": "123"
-    "name": "quiz.pdf",
+    1231,
+    12312,
   ],
   "startDate": "2018-04-23T18:25:43.511Z",
-  "startDate": "2020-04-23T18:25:43.511Z"
+  "endDate": "2020-04-23T18:25:43.511Z"
 }
 ```
