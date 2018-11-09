@@ -33,7 +33,7 @@ GET /subject/{subject_id}
 |--------------|--------------|--------------|----------------------------|
 | `subject_id` | integer      | yes          | The unique ID of subject   |
 
-## Example response:
+### Example response:
 - status: 200
 ```json
 {
