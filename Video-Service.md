@@ -7,7 +7,7 @@ GET /video/{videoId}
 |--------------|--------------|--------------|----------------------------|
 |`videoId`     | Long         | yes          | The unique id of Video     |
 
-# Example response
+### Example response
 * Status: 200
 
 ```json
