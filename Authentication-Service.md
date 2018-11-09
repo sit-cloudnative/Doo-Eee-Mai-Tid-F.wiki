@@ -69,6 +69,7 @@ Example response:
     "fullName" : "Pureewat Kaewpoy",
     "faculty" : "SIT",
     "major" : "IT",
+    "year": 3
 }
 ```
 
