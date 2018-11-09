@@ -18,7 +18,7 @@ Example response:
 ```json
 {
     "token" : "_________JUST_A_TOKEN_________",
-	"expiryDate" : "2018-11-10T15:59:32.715+0000"
+	"expiryDate" : 1536380205676
 }
 ```
 
@@ -42,29 +42,9 @@ Example response:
 ```json
 {
     "token" : "_________JUST_A_TOKEN_________",
-	"expiryDate" : "1536380205676"
+	"expiryDate" : 1536380205676
 }
 ```
-
----
-
-## Logout
-Logout from your authentication and remove you session in service.
-
-```
-POST /logout
-```
-
-|Attribute     |Type          |Required      |Description                 |
-|--------------|--------------|--------------|----------------------------|
-|No required|No required|No required|No required|
-
-```sh
-curl --header "Authorization: BEARER JUST_A_TOKEN" http://auth-service/logout
-```
-
-On success the HTTP status code is `200` and no JSON response is expected.
-
 ---
 
 ## Get Self User Data
@@ -85,8 +65,7 @@ curl --header "Authorization: BEARER JUST_A_TOKEN" http://auth-service/me
 Example response:
 ```json
 {
-    "id" : 1,
-    "studentId" : "59130500049",
+    "id" : "59130500049",
     "fullName" : "Pureewat Kaewpoy",
     "faculty" : "SIT",
     "major" : "IT",
