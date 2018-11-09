@@ -6,10 +6,10 @@
 
 
 ## Post Favorite
-Add a favorite class in this service.
+Add a favorite subject class in this service.
 
 ```
-POST /favorites
+POST /subject_favorites/{subject_id}/user/{user_id}
 ```
 
 Example request body:
@@ -17,7 +17,7 @@ Example request body:
 {
     "id" : 1,
     "userId" : 1,
-    "courseId" : 22
+    "subjectId" : 22
 }
 ```
 Example response:
@@ -25,15 +25,15 @@ Example response:
 {
     "id" : 1,
     "userId" : 1,
-    "courseId" : 22
+    "subjectId" : 22
 }
 ```
 
 ## Get Favorites
-Get all favorites class in this service.
+Get all favorite subject class in this service.
 
 ```
-GET /favorites
+GET /subject_favorites/user/{user_id}
 ```
 
 Example response:
@@ -42,26 +42,12 @@ Example response:
   {
     "id" : 1,
     "userId" : 1,
-    "courseId" : 22
+    "subjectId" : 22
   },
   {
     "id" : 2,
     "userId" : 1,
-    "courseId" : 33
+    "subjectId" : 33
   },
 ]
-```
-
-## Delete Favorite
-Delete a favorite class in this service.
-```
-DELETE /favorites/{favoriteId}
-```
-Example response:
-```json
-{
-    "id" : 1,
-    "userId" : 1,
-    "courseId" : 22
-}
 ```
