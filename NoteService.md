@@ -7,27 +7,28 @@ POST /notes
 
 |Attribute     |Type          |Required      |Description                 |
 |--------------|--------------|--------------|----------------------------|
+|`userId`|number|yes|Id of a user.|
 |`videoId`|number|yes|The id of a video to add a note to.|
 |`content`|string|yes|Note content|
 
 Example request body:
 ```json
 {
-    "videoId": 1,
-    "content": "<p>โน้ตของฉัน</p><p>คลาวด์เนทีฟ คือ ก้อนเมฆบ่นิ</p>"
+    "userId": 1,
+    "videoId": 8380,
+    "content": "Oh hi! Here is a short note you typed."
 }
 ```
 
 Example response:
 ```json
 {
-    "code": 200,
-    "message": "Successfully added a note to video",
-    "data": {
-        "id": 52,
-        "videoId": 1,
-        "content": "<p>โน้ตของฉัน</p><p>คลาวด์เนทีฟ คือ ก้อนเมฆบ่นิ</p>"
-    }
+    "createdAt": "2018-11-09T16:12:33.721+0000",
+    "updatedAt": "2018-11-09T16:12:33.721+0000",
+    "id": 9,
+    "userId": 1,
+    "videoId": 8286,
+    "content": "Oh hi! Here is a short note you typed."
 }
 ```
 
