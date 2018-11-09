@@ -26,40 +26,26 @@ Example response:
 
 ## Get Subjects
 
-Get all subjects in this service.
+Get all subjects by program's id.
 
 ```
-GET v1/subjects
+GET /program/{program_id}/subjects
 ```
 
 |Attribute     |Type          |Required      |Description                 |
 |--------------|--------------|--------------|----------------------------|
-|`id`|integer|yes|The unique ID of user|
-|`name`|string|yes|The user first and last name|
+| `id`         | integer      | yes          | The unique ID of program   |
 
 Example response:
 ```json
-{
-  "subjects": [
-    {
-      "id" : 1,
-      "name" : "INT XXX - Cloud Native",
-      "videos": [{ ... }],
-      "materials": [{ ... }],
-      "created_at": "2014-05-07T16:22:48-04:00",
-      "updated_at": "2014-05-07T16:22:48-04:00"
-    },
-    {
-      "id" : 2,
-      "name" : "INT XXX - Cloud Native 2",
-      "videos": [{ ... }],
-      "materials": [{ ... }],
-      "created_at": "2014-05-07T16:22:48-04:00",
-      "updated_at": "2014-05-07T16:22:48-04:00"
-    }
-  ]
-}
-
+[
+  {
+    "subject_id": "2",
+    "subject_name": "IT Fundamental",
+    "subject_code": "INT101",
+    "subject_description": ""
+  }
+]
 ```
 ## Get One Subject
 Get subject by id.
