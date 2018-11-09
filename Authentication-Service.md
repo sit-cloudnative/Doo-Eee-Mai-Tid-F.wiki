@@ -11,14 +11,14 @@ POST /login
 |`password`|string|yes|The password that use to login with LDAP|
 
 ```sh
-curl --data "studentId=58130500009&password=awesome_password" http://auth-service/login
+curl --data "studentId=59130500049&password= 94000503195" http://auth-service/login
 ```
 
 Example response:
 ```json
 {
     "token" : "_________JUST_A_TOKEN_________",
-	"expiryDate" : "1536380205676"
+	"expiryDate" : "2018-11-10T15:59:32.715+0000"
 }
 ```
 
@@ -86,10 +86,10 @@ Example response:
 ```json
 {
     "id" : 1,
-    "studentId" : "58130500009",
-    "fullName" : "Kanisorn Sutham",
-    "faculty" : "Information Technology",
-    "major" : "Information Technology",
+    "studentId" : "59130500049",
+    "fullName" : "Pureewat Kaewpoy",
+    "faculty" : "SIT",
+    "major" : "IT",
 }
 ```
 
