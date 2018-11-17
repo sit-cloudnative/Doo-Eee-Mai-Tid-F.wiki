@@ -11,7 +11,7 @@ POST /login
 |`password`|string|yes|The password that use to login with LDAP|
 
 ```sh
-curl --data "studentId=59130500049&password= 94000503195" http://auth-service/login
+curl --data "studentId=59130500049&password=94000503195" http://auth-service/login
 ```
 
 Example response:
@@ -35,7 +35,7 @@ POST /refresh-token
 |No required|No required|No required|No required|
 
 ```sh
-curl --header "Authorization: BEARER JUST_A_TOKEN" http://auth-service/refresh-token
+curl --header "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1OTEzMDUwMDA0OSJ9.dZrBSLY-aCnaH4NyP8yH4XGtd0M5V0GNfWckLO3tvUQ" http://auth-service/refresh-token
 ```
 
 Example response:
