@@ -17,8 +17,8 @@ curl --data "studentId=59130500049&password= 94000503195" http://auth-service/lo
 Example response:
 ```json
 {
-    "token" : "_________JUST_A_TOKEN_________",
-	"expiryDate" : 1536380205676
+    "token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1OTEzMDUwMDA0OSJ9.dZrBSLY-aCnaH4NyP8yH4XGtd0M5V0GNfWckLO3tvUQ",
+    "expiryDate" : 1536380205676
 }
 ```
 
@@ -41,8 +41,8 @@ curl --header "Authorization: BEARER JUST_A_TOKEN" http://auth-service/refresh-t
 Example response:
 ```json
 {
-    "token" : "_________JUST_A_TOKEN_________",
-	"expiryDate" : 1536380205676
+    "token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1OTEzMDUwMDA0OSJ9.dZrBSLY-aCnaH4NyP8yH4XGtd0M5V0GNfWckLO3tvUQ",
+    "expiryDate" : 1536380205676
 }
 ```
 ---
