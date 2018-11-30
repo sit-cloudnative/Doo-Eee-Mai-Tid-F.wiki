@@ -1,4 +1,17 @@
 
+# Important
+For all endpoints, you '**must**' request with '**Authorization**' header so the middleware can get userId if necessary. 
+Or else, you will get **'400 Bad Request**' response.
+
+Example request header:
+```json
+{
+    "Authorization": "Bearer ________token________",
+}
+```
+
+---
+
 ## Create Note
 Add a note for a video.
 
@@ -178,14 +191,8 @@ Example response:
 Get a note by using user ID.
 
 ```
-GET /notes/user/{userId}
+GET /notes/user
 ```
-
-Request Query
-
-|Attribute     |Type          |Required      |Description                 |
-|--------------|--------------|--------------|----------------------------|
-|`userId`|number|yes|Id of a user.|
 
 Example response:
 ```json
