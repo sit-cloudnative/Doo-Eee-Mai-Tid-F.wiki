@@ -1,3 +1,4 @@
+
 ## Create Note
 Add a note for a video.
 
@@ -194,6 +195,32 @@ Example response:
     "id": 1,
     "userId": 1,
     "videoId": 8380,
+    "content": "Oh hi! Here is a short note you typed."
+}
+```
+
+---
+
+## Get Note by Video ID and User ID
+
+```
+GET /notes/user/video/{videoId}
+```
+
+Request Query
+
+|Attribute     |Type          |Required      |Description                 |
+|--------------|--------------|--------------|----------------------------|
+|`videoId`|number|yes|Id of a video.|
+
+Example response:
+```json
+{
+    "createdAt": "2018-11-30T15:13:18.000+0000",
+    "updatedAt": "2018-11-30T15:13:18.000+0000",
+    "id": 11,
+    "userId": 58130500009,
+    "videoId": 8081,
     "content": "Oh hi! Here is a short note you typed."
 }
 ```
