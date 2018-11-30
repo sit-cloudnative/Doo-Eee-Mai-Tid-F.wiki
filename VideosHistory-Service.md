@@ -1,19 +1,14 @@
 ## Table of Contents
-* [GET /video_histories](#get*video_histories)
-* [GET /video_histories/{id}](#get*video_historiesid)
-* [POST /video_histories](#post*video_histories)
-* [PUT /video_histories/{id}](#put*video_historiesid)
-* [DELETE /video_histories/{id}](#delete*video_historiesid)
-* [GET /videos_histories/users/{user_id}](#get*videos_historiesusersuser_id)
-* [GET /videos_histories/videos/{video_id}](#get-videos_historiesvideosvideo_id)
+* [GET /users/video-history](#get*video_histories)
+* [POST /users/video-history](#post*video_histories)
+* [DELETE /users/video-history](#delete*video_historiesid)
 ___
 
 
-## GET /video_histories
+## GET /users/video-history
 
-List all video history.
+List all user video history.
 
-===
 ### Example response
 
 * Status: 200
@@ -22,36 +17,19 @@ List all video history.
 ```json
 [
   {
-    "id": 1,
     "user_id": 1,
-    "video_id": 2,
-    "timestamp": 120
+    "video_id": 2
+  },
+  {
+    "user_id": 1,
+    "video_id": 3
   }
 ]
 ```
 
-## GET /video_histories/{id}
+## POST /users/video-history
 
-Get video history by id
-
-===
-### Example response
-
-* Status: 200
-* Content-Type: "application/json"
-
-```json
-{
-  "id": 1,
-  "user_id": 1,
-  "video_id": 2,
-  "timestamp": 120
-}
-```
-
-## POST /video_histories
-
-Create a new video history.
+Create a user video history.
 
 * Content-Type: "application/json"
 * Accept: "application/json"
@@ -60,100 +38,32 @@ Create a new video history.
 {
   "user_id": 1,
   "video_id": 2,
-  "timestamp": 120
 }
 ```
-===
+
 ### Example response
 
 * Status: 201
 * Content-Type: "application/json"
 ```json
 {
-  "id": 1,
   "user_id": 1,
   "video_id": 2,
-  "timestamp": 120
 }
 ```
 
-## PUT /video_histories/{id}
-
-Update video history data by id
-
-* Content-Type: "application/json"
-* Accept: "application/json"
-
-```json
-{
-  "user_id": 1,
-  "video_id": 2,
-  "timestamp": 300
-}
-```
-===
-### Example response
-
-* Status: 200
-* Content-Type: "application/json"
-
-```json
-{
-  "id": 1,
-  "user_id": 1,
-  "video_id": 2,
-  "timestamp": 300
-}
-```
-
-## DELETE /video_histories/{id}
+## DELETE /users/video-history
 
 Delete video history by using id
 
-===
 ### Example response
 
-* Status: 200
-* Content-Type: "application/json"
-
-```json
-{}
-```
-
-## GET /videos_histories/users/{user_id}
-
-Retrieved video history by using user's id
-
-===
-### Example response
-
-* Status: 200
+* Status: 204
 * Content-Type: "application/json"
 
 ```json
 {
-  "id": 1,
   "user_id": 1,
   "video_id": 2,
-  "timestamp": 300
-}
-```
-
-## GET /videos_histories/videos/{video_id}
-
-Retrieved video history by using video's id
-
-===
-### Example response
-
-* Status: 200
-* Content-Type: "application/json"
-
-```json
-{
-  "id": 1,
-  "user_id": 1,
-  "video_id": 2,
-  "timestamp": 300
 }
 ```
