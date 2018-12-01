@@ -4,10 +4,10 @@ For all endpoints, you '**must**' request with '**Authorization**' header so the
 Or else, you will get **'400 Bad Request**' response.
 
 Example request header:
-```json
-{
-    "Authorization": "Bearer ________token________",
-}
+
+```
+Header
+Authorization: Bearer {token}
 ```
 
 ---
