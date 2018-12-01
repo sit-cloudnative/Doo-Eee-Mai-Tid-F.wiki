@@ -59,7 +59,7 @@ GET /me
 |No required|No required|No required|No required|
 
 ```sh
-curl --header "Authorization: BEARER JUST_A_TOKEN" http://auth-service/me
+curl --header "Authorization: Bearer JUST_A_TOKEN" http://auth-service/me
 ```
 
 Example response:
