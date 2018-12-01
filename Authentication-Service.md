@@ -7,11 +7,11 @@ POST /login
 
 |Attribute     |Type          |Required      |Description                 |
 |--------------|--------------|--------------|----------------------------|
-|`studentId`|string|yes|The student ID that you want to loging in.|
+|`userId`|string|yes|The student ID that you want to loging in.|
 |`password`|string|yes|The password that use to login with LDAP|
 
 ```sh
-curl --data "studentId=59130500049&password=94000503195" http://auth-service/login
+curl --data "userId=59130500049&password=94000503195" http://auth-service/login
 ```
 
 Example response:
