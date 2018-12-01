@@ -3,6 +3,12 @@ Material service use for keeping a file of each course
 ***
 # API for Material Service in route /materials
 ## [Get] Get material in course by courseId `/subjects/:subjectId/materials`
+
+```
+Header
+Authorization: Bearer {token}
+```
+
 output should be
 ```json
 [
@@ -24,6 +30,12 @@ output should be
 ```
 ## [Get] Get all materials `/materials`
 output should be
+
+```
+Header
+Authorization: Bearer {token}
+```
+
 ```json
 [
  {
@@ -46,8 +58,15 @@ output should be
 input should has
 1.File
 2.isActive (boolean)
-```
+
 output should be `status 201`
+
+```
+Header
+Authorization: Bearer {token}
+```
+
+
 ```json
 {
    "fileName": "20181106-220108-001_hello_cloud_native.pdf",
